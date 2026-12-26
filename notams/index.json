@@ -1,0 +1,30 @@
+{
+  "updated": "2026-12-26T19:30:30Z",
+  "files": {
+    "ar-notams.geojson": {
+      "bytes": 52633,
+      "sha256": "71b46f5a3ddca6fb0e238577912bf56deeae44a59be906ae5badc673e0e6378f",
+      "assetUpdated": "2026-12-26T17:38:24Z"
+    },
+    "omae-notams.geojson": {
+      "bytes": 43854,
+      "sha256": "e4ade31a6887b280feffbe634085543ebb7cbbebc3c59045b2631e1c130ad35b",
+      "assetUpdated": "2026-12-26T13:39:39Z"
+    },
+    "uk-notams.geojson": {
+      "bytes": 262307,
+      "sha256": "d0076ada18879d2a5fa3c8d8078e2c413ec505ef152018e0eccf03a4538365d3",
+      "assetUpdated": "2026-12-26T17:49:27Z"
+    },
+    "us-notams.geojson": {
+      "bytes": 206761,
+      "sha256": "8c60ab7eb81887e4d9ebd5001af814d63d1de566c1dd4e4391f634608c16ed7a",
+      "assetUpdated": "2026-12-26T19:30:12Z"
+    },
+    "ar-supplements.json": {
+      "bytes": 53329,
+      "sha256": "be82361542e129b7d05dc5bb821cd6bbfff6495407711d72bd2ea196086d9503",
+      "assetUpdated": "2026-12-26T17:50:28Z"
+    }
+  }
+}
